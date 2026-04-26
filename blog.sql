@@ -22,6 +22,7 @@
 DROP TABLE IF EXISTS `artikel`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!40101 SET character_set_client = utf8 */;
+
 CREATE TABLE `artikel` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `id_penulis` int(11) NOT NULL,
